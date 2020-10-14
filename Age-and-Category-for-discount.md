@@ -1,14 +1,21 @@
 age = int(input("Please Enter Your Age: "))
+category = ['Child', 'Teenager', 'Adults', 'Senior Citizen']
 
 if age <= 10:
-    print("Category: Child \n You can travel free")
+    print(category[0])
+    print("You Can Travel For Free")
 elif age <= 17:
-    print("Category: Teenager \n You can avail 70% Discount")
+    print(category[1])
+    print("You Can Avail 70% Discount")
 elif age <= 30:
-    print("Category: Adult \n You can avail 30% Discount")
+    print(category[2])
+    print("You Can Avail 30% Discount")
 elif age <= 40:
-    print("Category: Adult \n You can avail 40% Discount")
+    print(category[2])
+    print("You Can Avail 40% Discount")
 elif age <= 50:
-    print("Category: Adult \n You can avail 50% Discount")
+    print(category[2])
+    print("You Can Avail 50% Discount")
 else:
-    print("Category: Senior Citizen \n You can avail 80% Discount")
+    print(category[3])
+    print("You Can Avail 80% Discount")
